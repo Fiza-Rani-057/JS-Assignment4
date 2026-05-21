@@ -16,12 +16,24 @@
             background-attachment: fixed;
             margin-top: 200px;
             font-family:Arial, Helvetica, sans-serif;
-            text-shadow: 2px 2px 5px burlywood;
+            text-shadow: 2px 2px 10px burlywood;
             word-spacing: 5px;
         }
         h2{
             font-family:Verdana, Geneva, Tahoma, sans-serif;
             font-weight: bold;
+        }
+      @media only screen and (max-width: 468px)  {
+        body{
+            font-size: 10%;
+            margin-top: 100px;
+            margin-left: 20px;
+            margin-right: 10px;
+         background-image: url(Image/bg\ iamge.jpg);
+        }
+        h2{
+       font-size: 25px;
+        }
         }
 
     </style>
@@ -30,12 +42,11 @@
     <h2> Rules for naming JS variable </h2>
     <script>
 
-
- document.write("<p style='color:white; font-size:20px;'>Variables name can only contain $, _ and number. For Example: $my_1stVariable</p>");
+ document.write( "<p style='color:white; font-size:20px;'>Variables name can only contain $, _ and number. For Example: $my_1stVariable</p>");
 
  document.write("<p style='color:white; font-size:20px;'>Variable name must begin with a letter, $ or _. For Example: $name, _name or name</p>");
 
- document.write("<p style='color:white; font-size:20px;'>Variable names are case sensitive</p>");
+ document.write("<p style='color:white; font-size:20px;'>Variable names are case sensitive.</p>");
 
  document.write("<p style='color:white; font-size:20px;'>Variable name should not be JS keywords.</p>");
 
